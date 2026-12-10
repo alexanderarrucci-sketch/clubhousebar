@@ -23,10 +23,10 @@ Everything you'd change is in `index.html`; look for `EDIT ME` comments. Colors 
 - [ ] Phone number: the **Call** button (`href="tel:+1718…"`) and the Find us section
 - [ ] Instagram handle: the **Instagram** button and the footer link
 - [ ] Facebook link, or delete it
-- [ ] Hours (today's row highlights automatically)
+- [ ] Hours: set `data-hours="16:00-02:00"` (or `"closed"`) on each day in the Hours table header. The board, today's light and the "Open now" sign all update from those, in New York time.
 - [ ] Street number
 - [ ] Happy hour, or delete the Specials section
-- [ ] Three photos
+- [ ] Three photos (the strip swipes on phones)
 - [ ] Add `streetAddress`, `telephone`, `openingHours` to the JSON-LD in `<head>`
 - [ ] Make the Google Maps listing (Google Business Profile) match the site
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Clubhouse Sports Bar &amp; Lounge · Avenue N, Brooklyn</title>
     <meta name="description" content="Neighborhood sports bar on Avenue N in Brooklyn. Every game on. 21 and over." />
-    <meta name="theme-color" content="#123d2a" />
+    <meta name="theme-color" content="#0f3a29" />
     <meta property="og:title" content="Clubhouse Sports Bar & Lounge" />
     <meta property="og:description" content="Neighborhood sports bar on Avenue N, Brooklyn. Every game on. 21+." />
     <meta property="og:type" content="website" />
@@ -26,94 +26,108 @@
     </script>
   </head>
   <body>
-    <header class="top">
-      <div class="wrap">
-        <h1 class="name">Clubhouse</h1>
-        <p class="kind">Sports Bar &amp; Lounge</p>
-        <p class="where">Avenue N · Brooklyn · 21+</p>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r=".6" fill="currentColor"/></g></symbol>
+    </svg>
 
-        <!-- EDIT ME: phone number and Instagram handle -->
-        <nav class="actions" aria-label="Contact">
-          <a class="btn" href="tel:" data-todo="phone">Call</a>
-          <a
-            class="btn"
-            href="https://www.google.com/maps/search/?api=1&amp;query=Clubhouse+Sports+Bar+Avenue+N+Brooklyn"
-            target="_blank"
-            rel="noopener"
-            >Directions</a
-          >
-          <a class="btn" href="https://instagram.com/" target="_blank" rel="noopener" data-todo="instagram">Instagram</a>
+    <div class="board">
+      <header class="head">
+        <p class="lamp" data-status hidden><span class="lamp__bulb"></span><span data-status-text></span></p>
+
+        <h1 class="name" aria-label="Clubhouse">
+          <span class="plate" aria-hidden="true">C</span><span class="plate" aria-hidden="true">L</span><span class="plate" aria-hidden="true">U</span><span class="plate" aria-hidden="true">B</span><span class="plate" aria-hidden="true">H</span><span class="plate" aria-hidden="true">O</span><span class="plate" aria-hidden="true">U</span><span class="plate" aria-hidden="true">S</span><span class="plate" aria-hidden="true">E</span>
+        </h1>
+        <p class="sub">Sports Bar &amp; Lounge</p>
+        <p class="loc">Avenue N <i>·</i> Brooklyn <i>·</i> <b>21+</b></p>
+
+        <!-- EDIT ME: phone number and Instagram handle (also in the phone bar at the bottom). -->
+        <nav class="actions" aria-label="Contact" data-actions>
+          <a class="plate plate--btn" href="tel:"><svg><use href="#i-phone" /></svg>Call</a>
+          <a class="plate plate--btn" href="https://www.google.com/maps/search/?api=1&amp;query=Clubhouse+Sports+Bar+Avenue+N+Brooklyn" target="_blank" rel="noopener"><svg><use href="#i-pin" /></svg>Directions</a>
+          <a class="plate plate--btn" href="https://instagram.com/" target="_blank" rel="noopener"><svg><use href="#i-camera" /></svg>Instagram</a>
         </nav>
-      </div>
-    </header>
+      </header>
 
-    <main class="wrap">
-      <!-- PHOTO SLOT: the bar on a game night. Replace the div with
-           <img src="/photos/bar.jpg" alt="Clubhouse on a game night" /> -->
-      <figure class="photo photo--main">
-        <div class="photo__slot">Photo: the bar on a game night</div>
-      </figure>
+      <main>
+        <!--
+          PHOTOS: swipe on phones, a row of three on bigger screens.
+          Put images in public/photos/ and replace each placeholder div with
+          <img src="/photos/bar.jpg" alt="Clubhouse on a game night" loading="lazy" />
+        -->
+        <div class="photos" tabindex="0" aria-label="Photos of the bar">
+          <figure class="photo"><div class="photo__slot">Photo: the bar on a game night</div></figure>
+          <figure class="photo"><div class="photo__slot">Photo: a drink on the bar</div></figure>
+          <figure class="photo"><div class="photo__slot">Photo: the front door</div></figure>
+        </div>
 
-      <p class="intro">
-        Your neighborhood sports bar. Every game on, cold beer, good whiskey. If it's on TV, ask and we'll put it on.
-      </p>
+        <p class="intro">Your neighborhood sports bar. Every game on, cold beer, good whiskey. If it's on TV, ask and we'll put it on.</p>
 
-      <section aria-labelledby="hours-title">
-        <h2 id="hours-title">Hours</h2>
-        <!-- EDIT ME: real hours. Keep the data-day numbers (0 = Sunday) so today gets highlighted. -->
-        <table class="hours">
-          <tbody>
-            <tr data-day="1"><th>Monday</th><td>—</td></tr>
-            <tr data-day="2"><th>Tuesday</th><td>—</td></tr>
-            <tr data-day="3"><th>Wednesday</th><td>—</td></tr>
-            <tr data-day="4"><th>Thursday</th><td>—</td></tr>
-            <tr data-day="5"><th>Friday</th><td>—</td></tr>
-            <tr data-day="6"><th>Saturday</th><td>—</td></tr>
-            <tr data-day="0"><th>Sunday</th><td>—</td></tr>
-          </tbody>
-        </table>
-        <p class="note">Open late for big games. Check Instagram for what's on tonight.</p>
-      </section>
+        <section class="panel" aria-labelledby="hours-title">
+          <h2 class="label" id="hours-title">Hours</h2>
+          <!--
+            EDIT ME: set data-hours on each day, 24-hour clock, e.g. data-hours="16:00-02:00".
+            Past midnight is fine. Use data-hours="closed" for a day off.
+            The board, today's light and the "Open now" sign all update from these.
+            Times are New York time.
+          -->
+          <table class="linescore">
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col" data-day="1" data-hours="">Mon</th>
+                <th scope="col" data-day="2" data-hours="">Tue</th>
+                <th scope="col" data-day="3" data-hours="">Wed</th>
+                <th scope="col" data-day="4" data-hours="">Thu</th>
+                <th scope="col" data-day="5" data-hours="">Fri</th>
+                <th scope="col" data-day="6" data-hours="">Sat</th>
+                <th scope="col" data-day="0" data-hours="">Sun</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-row="open"><th scope="row">Open</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr data-row="close"><th scope="row">Close</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+          <p class="note">Open late for big games. Check Instagram for what's on tonight.</p>
+        </section>
 
-      <section aria-labelledby="specials-title">
-        <h2 id="specials-title">Specials</h2>
-        <!-- EDIT ME: happy hour / standing specials. Delete this section if there aren't any. -->
-        <p>Happy hour: <span class="todo">days and times to be added</span></p>
-      </section>
+        <section class="panel" aria-labelledby="specials-title">
+          <h2 class="label" id="specials-title">Specials</h2>
+          <!-- EDIT ME: happy hour / standing specials. Delete this section if there aren't any. -->
+          <p>Happy hour <span class="todo">days and times to be added</span></p>
+        </section>
 
-      <section aria-labelledby="parties-title">
-        <h2 id="parties-title">Private parties</h2>
-        <p>Birthdays, fantasy drafts, team nights. Call or message us on Instagram to book.</p>
-      </section>
+        <section class="panel" aria-labelledby="parties-title">
+          <h2 class="label" id="parties-title">Private parties</h2>
+          <p>Birthdays, fantasy drafts, team nights. Call or message us on Instagram to book.</p>
+        </section>
 
-      <div class="photo-pair">
-        <!-- PHOTO SLOTS: a drink on the bar, and the front of the bar. -->
-        <figure class="photo"><div class="photo__slot">Photo: a drink on the bar</div></figure>
-        <figure class="photo"><div class="photo__slot">Photo: the front door</div></figure>
-      </div>
+        <section class="panel" aria-labelledby="find-title">
+          <h2 class="label" id="find-title">Find us</h2>
+          <!-- EDIT ME: street number and phone -->
+          <address><span class="todo">No. —</span> Avenue N, Brooklyn, NY<br /><span class="todo">Phone to be added</span></address>
+          <p>21 and over. Bring a valid ID.</p>
+        </section>
+      </main>
 
-      <section aria-labelledby="find-title">
-        <h2 id="find-title">Find us</h2>
-        <!-- EDIT ME: street number and phone -->
-        <address>
-          <span class="todo">No. —</span> Avenue N<br />
-          Brooklyn, NY<br />
-          <span class="todo">Phone to be added</span>
-        </address>
-        <p>21 and over. Bring a valid ID.</p>
-      </section>
-    </main>
-
-    <footer class="foot">
-      <div class="wrap">
+      <footer class="foot">
         <!-- EDIT ME: social links. Remove any you don't use. -->
         <ul class="social">
           <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
         </ul>
         <p>Clubhouse Sports Bar &amp; Lounge · Avenue N, Brooklyn · 21+ · Please drink responsibly.</p>
-      </div>
-    </footer>
+      </footer>
+    </div>
+
+    <!-- Phone only: slides up once the header buttons scroll away. EDIT ME: same links as above. -->
+    <nav class="dock" aria-label="Quick contact" data-dock>
+      <a href="tel:"><svg><use href="#i-phone" /></svg>Call</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Clubhouse+Sports+Bar+Avenue+N+Brooklyn" target="_blank" rel="noopener"><svg><use href="#i-pin" /></svg>Directions</a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener"><svg><use href="#i-camera" /></svg>Instagram</a>
+    </nav>
 
     <script type="module" src="/src/main.js"></script>
   </body>
