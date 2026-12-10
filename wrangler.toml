@@ -1,0 +1,6 @@
+# Cloudflare Pages config. Nothing here deploys on its own:
+# a deploy only happens when someone runs `npx wrangler pages deploy`
+# or connects this repo in the Cloudflare dashboard.
+name = "clubhouse-sports-bar"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
