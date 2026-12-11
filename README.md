@@ -20,6 +20,8 @@ Everything you'd change is in `index.html`; look for `EDIT ME` comments. Colors 
 
 ## Before launch
 
+The page currently shows **made-up placeholder details** so it looks finished: hours, the address 1234 Avenue N, the phone (718) 555-0100 (a number reserved for fiction), and Tue–Fri happy hour. Every one is marked `PLACEHOLDER` in `index.html`. Replace them all before going live.
+
 - [ ] Phone number: the **Call** button (`href="tel:+1718…"`) and the Find us section
 - [ ] Instagram handle: the **Instagram** button and the footer link
 - [ ] Facebook link, or delete it
